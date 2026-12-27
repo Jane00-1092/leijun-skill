@@ -34,7 +34,7 @@
 基于开放的 [Agent Skills](https://agentskills.io) 协议,可在 Claude Code、Codex、Cursor 等任何 skills-compatible 的 AI agent runtime 中运行。
 
 ```bash
-npx skills add 你的GitHub用户名/leijun-skill
+npx skills add Jane00-1092/leijun-skill
 ```
 
 手动安装时,目录名必须与 SKILL.md frontmatter 的 `name` 一致:`leijun-perspective`。
